@@ -19,7 +19,7 @@ month = int(input("Enter month number (1-12): "))
 if 1 <= month <= 12:
     print(f"The month {month} has {month_days[month]} days.")
 else:
-    print("Invalid month number! Please enter a number between 1 and 12.")
+    print("Enter number from 1-12")
 
     # Leap Year adjustment
 
@@ -49,4 +49,5 @@ if 1 <= month <= 12:
     else:
         print(f"The month {month} has {month_days[month]} days.")
 else:
+
     print("Invalid month number Please enter a number between 1 and 12.")
